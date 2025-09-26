@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.env
+.venv
+venv/
+ENV/
+
+# Jupyter/Notebook
+.ipynb_checkpoints/
+
+# IDEs/Editors
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Streamlit
+.streamlit/
+
+# Local data/temp
+*.sqlite3
+*.db
+temp_*
+
+# Cache
+.cache/
+**/.pytest_cache/
+**/.mypy_cache/
+
+# Node (if used by extensions)
+node_modules/
